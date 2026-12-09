@@ -11,9 +11,6 @@
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&color=58A6FF&center=true&vCenter=true&width=900&height=110&lines=Systems+Engineering+Student;Web+Development;Backend+Developer)](https://git.io/typing-svg)
 </div>
-<p align="center" >
- <img height="280rem" alt="Night Coding" src="https://raw.githubusercontent.com/AVS1508/AVS1508/master/assets/Night-Coding.gif" />
- </p>
 
 ## <img src="https://c.tenor.com/NCRHhqkXrJYAAAAi/programmers-go-internet.gif" width="25">  <b>About Me</b>
 
